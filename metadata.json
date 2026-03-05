@@ -1,0 +1,7 @@
+{
+  "name": "AI Music Mastering Studio",
+  "description": "A futuristic music mastering dashboard with an integrated AI assistant powered by the Gemini API. Features include real-time chat, live voice conversation with transcription, and advanced audio analysis tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
